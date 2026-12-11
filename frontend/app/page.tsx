@@ -34,9 +34,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
-       <h1 className="text-2xl font-bold text-gray-800 mb-2 text-center">
-          This is my change.
-        </h1>
       <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-md border border-gray-100">
         <h1 className="text-2xl font-bold text-gray-800 mb-2 text-center">
           Save Your Message
